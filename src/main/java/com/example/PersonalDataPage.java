@@ -59,8 +59,16 @@ public class PersonalDataPage extends BasePage {
                 // Model.of("")).setRequired(true).setLabel(Model.of("E-Mail")).add(errorClassAppender));
 
                 // Address
-                java.util.List<String> countryOptions = java.util.Arrays.asList("Deutschland", "Österreich", "Schweiz",
-                                "Niederlande", "Frankreich", "Andere");
+                /*
+                 * java.util.List<String> countryOptions =
+                 * java.util.Arrays.asList("Deutschland", "Österreich", "Schweiz",
+                 * "Niederlande", "Frankreich", "Andere");
+                 */
+                /*
+                 * form.add(new org.apache.wicket.markup.html.form.DropDownChoice<>("country",
+                 * Model.of("Deutschland"),
+                 * countryOptions).add(errorClassAppender));
+                 */
 
                 // Back Button - Use BookmarkablePageLink for stateless navigation
                 form.add(new org.apache.wicket.markup.html.link.BookmarkablePageLink<>("backButton", HomePage.class));

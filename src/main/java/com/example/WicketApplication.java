@@ -25,4 +25,16 @@ public class WicketApplication extends WebApplication {
 		mountPage("/personal-data", PersonalDataPage.class);
 		mountPage("/success", SuccessPage.class);
 	}
+
+	@Override
+	public org.apache.wicket.RuntimeConfigurationType getConfigurationType() {
+		String config = System.getProperty("wicket.configuration");
+		if (config == null) {
+			config = System.getenv("WICKET_CONFIGURATION");
+		}
+		if ("deployment".equalsIgnoreCase(config)) {
+			return org.apache.wicket.RuntimeConfigurationType.DEPLOYMENT;
+		}
+		return org.apache.wicket.RuntimeConfigurationType.DEVELOPMENT;
+	}
 }

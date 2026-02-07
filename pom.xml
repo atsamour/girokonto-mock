@@ -2,10 +2,10 @@
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>com.example</groupId>
-	<artifactId>ing-recreate</artifactId>
+	<artifactId>girokonto-mock</artifactId>
 	<packaging>war</packaging>
 	<version>1.0-SNAPSHOT</version>
-	<name>ing-recreate</name>
+	<name>girokonto-mock</name>
 	<description>Recreation of ING Girokonto page using Apache Wicket</description>
 
 	<properties>
