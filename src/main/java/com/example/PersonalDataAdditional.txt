@@ -1,0 +1,58 @@
+// form.add(new TextField<>("email", Model.of("")).setRequired(true)
+                // .add(org.apache.wicket.validation.validator.EmailAddressValidator.getInstance())
+                // .setLabel(Model.of("E-Mail")).add(errorClassAppender));
+
+                // Address
+                // java.util.List<String> countryOptions =
+                // java.util.Arrays.asList("Deutschland", "Österreich", "Schweiz",
+                // "Niederlande", "Frankreich", "Andere");
+                // form.add(new org.apache.wicket.markup.html.form.DropDownChoice<>("country",
+                // Model.of("Deutschland"),
+                // countryOptions).add(errorClassAppender));
+
+                // form.add(new TextField<>("street",
+                // Model.of("")).setRequired(true).setLabel(Model.of("Straße"))
+                // .add(errorClassAppender));
+                // form.add(new TextField<>("zipCode",
+                // Model.of("")).setRequired(true).setLabel(Model.of("PLZ"))
+                // .add(errorClassAppender));
+                // form.add(new TextField<>("city",
+                // Model.of("")).setRequired(true).setLabel(Model.of("Stadt"))
+                // .add(errorClassAppender));
+
+                // RadioGroup<String> residenceGroup = new RadioGroup<>("residenceGroup",
+                // Model.of(""));
+                // residenceGroup.setRequired(true);
+                // form.add(residenceGroup);
+                // residenceGroup.add(new Radio<>("residenceYes", Model.of("yes")));
+                // residenceGroup.add(new Radio<>("residenceNo", Model.of("no")));
+
+                // // Details
+                // form.add(new TextField<>("birthDate", Model.of("")).add(errorClassAppender));
+                // form.add(new
+                // org.apache.wicket.markup.html.form.DropDownChoice<>("birthCountry",
+                // Model.of("Deutschland"), countryOptions).add(errorClassAppender));
+                // form.add(new
+                // org.apache.wicket.markup.html.form.DropDownChoice<>("citizenship",
+                // Model.of("Deutschland"),
+                // countryOptions).add(errorClassAppender));
+
+                // // Dropdowns
+                // java.util.List<String> maritalStatusOptions =
+                // java.util.Arrays.asList("ledig", "verheiratet",
+                // "zusammenlebend", "getrennt lebend", "geschieden", "verwitwet");
+                // form.add(new
+                // org.apache.wicket.markup.html.form.DropDownChoice<>("maritalStatus",
+                // Model.of(""),
+                // maritalStatusOptions).add(errorClassAppender));
+
+                // java.util.List<String> occupationOptions = java.util.Arrays.asList(
+                // "Angestellt", "Arbeiter*in", "Auszubildende*r", "Verbeamtet",
+                // "Freiberufler*in", "Haushaltsführende Person", "Ohne Beschäftigung",
+                // "Privatier*e", "Rentner*in, Pensionär*in", "Schüler*in",
+                // "Selbständig", "Student*in", "Soldat*in");
+                // form.add(new
+                // org.apache.wicket.markup.html.form.DropDownChoice<>("occupation",
+                // Model.of(""),
+                // occupationOptions).setRequired(true).setLabel(Model.of("Beruf"))
+                // .add(errorClassAppender));

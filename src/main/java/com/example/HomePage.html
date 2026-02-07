@@ -1,0 +1,61 @@
+<wicket:extend>
+    <div class="container">
+        <h1>Girokonto beantragen</h1>
+
+        <form wicket:id="form">
+            <div class="card">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <div class="card-content">
+                    <div class="left-panel">
+                        <p class="question-text">
+                            <strong>Sind Sie neu hier oder haben Sie bereits ein Girokonto bei der ING?</strong>
+                        </p>
+                        <p class="question-text">
+                            Bitte w&auml;hlen Sie aus.
+                        </p>
+                    </div>
+
+                    <div class="right-panel">
+                        <div class="tile-group">
+
+                            <!-- Custom Label wrapping the radio for clickability -->
+                            <label class="tile selected">
+                                <span class="tile-icon">&#10003;</span>
+                                <span class="tile-label">Ja, ich bin neu</span>
+                                <span class="tile-subtext">Ich habe noch kein Produkt (z.B. Depot) bei der ING.</span>
+                                <input type="radio" name="customerType" value="NEW" checked>
+                            </label>
+
+                            <label class="tile">
+                                <span class="tile-icon">&#10003;</span>
+                                <span class="tile-label">Ich bin bereits Kunde</span>
+                                <span class="tile-subtext">Ich habe bereits Zugangsdaten f&uuml;r das Banking.</span>
+                                <input type="radio" name="customerType" value="EXISTING">
+                            </label>
+
+                        </div>
+
+                        <div class="action-area">
+                            <button class="next-btn" type="submit">Weiter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                document.querySelectorAll('.tile').forEach(tile => {
+                    tile.addEventListener('click', function () {
+                        document.querySelectorAll('.tile').forEach(t => t.classList.remove('selected'));
+                        this.classList.add('selected');
+                        // Ensure the radio button is checked (handled by label, but good for safety)
+                        const radio = this.querySelector('input[type="radio"]');
+                        if (radio) radio.checked = true;
+                    });
+                });
+            </script>
+        </form>
+    </div>
+</wicket:extend>

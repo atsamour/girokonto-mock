@@ -1,0 +1,321 @@
+@import url('style_feedback.css');
+
+body {
+    font-family: 'ING Me', sans-serif;
+    /* Fallback if not available */
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Header */
+.top-bar {
+    background-color: #f0f0f0;
+    /* Light grey/blueish */
+    padding: 5px 20px;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 12px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.top-bar a {
+    text-decoration: none;
+    color: #666;
+    margin-left: 20px;
+}
+
+.main-nav {
+    background-color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-weight: bold;
+    color: #ff6200;
+    /* ING Orange */
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 30px;
+    margin-right: 10px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.login-btn {
+    background-color: #ff6200;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main Content */
+.container {
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-bar {
+    height: 4px;
+    background: #e0e0e0;
+    width: 100%;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #008000;
+    /* Or blue depending on exact state */
+    width: 10%;
+    /* Initial state */
+}
+
+.card-content {
+    display: flex;
+    padding: 40px;
+}
+
+.left-panel {
+    width: 40%;
+    padding-right: 40px;
+}
+
+.question-text {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.right-panel {
+    width: 60%;
+}
+
+/* Tiles / Radio Buttons */
+.tile-group {
+    display: flex;
+    gap: 20px;
+}
+
+.tile {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    cursor: pointer;
+    transition: border-color 0.3s;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    text-align: center;
+}
+
+.tile:hover {
+    border-color: #999;
+}
+
+.tile input[type="radio"] {
+    display: none;
+    /* Hide default radio inside tiles */
+}
+
+.tile.selected {
+    border: 2px solid #ff6200;
+}
+
+.tile-icon {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #ff6200;
+}
+
+.tile-label {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.tile-subtext {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Button */
+.action-area {
+    margin-top: 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.next-btn {
+    background-color: #ff6200;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.next-btn:hover {
+    background-color: #e55800;
+}
+
+/* Footer */
+.bic-bar {
+    background-color: #e0e0e0;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+.main-footer {
+    background-color: #333;
+    color: white;
+    padding: 40px 0;
+    text-align: left;
+}
+
+.footer-content {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.footer-col a {
+    color: #ccc;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Form Styles for Step 2 */
+.card-content-vertical {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-content-vertical h2 {
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    box-sizing: border-box;
+    /* Ensures padding doesn't increase width */
+}
+
+.form-input:focus {
+    border-color: #ff6200;
+    outline: none;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.half-width {
+    flex: 1;
+}
+
+.radio-options {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-label {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.section-title {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 300;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.form-select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.form-select:focus {
+    border-color: #ff6200;
+    outline: none;
+}

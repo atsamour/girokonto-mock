@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:wicket="http://wicket.apache.org">
+<head>
+    <meta charset="utf-8" />
+    <title>ING Girokonto</title>
+    <link rel="stylesheet" href="style.css" type="text/css" media="screen" title="Stylesheet" />
+</head>
+<body>
+    
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+        <a href="#">Privatkunden</a>
+        <a href="#">Business Banking</a>
+        <a href="#">Wholesale Banking</a>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+        <div class="logo">
+            <!-- Placeholder for Lion Logo -->
+            <span style="color:#ff6200; font-size:24px;">&#9813;</span> ING
+        </div>
+        <div class="nav-links">
+            <a href="#">Girokonto</a>
+            <a href="#">Sparen &amp; Anlegen</a>
+            <a href="#">Kredite &amp; Baufinanzierung</a>
+            <a href="#">Wertpapiere</a>
+            <a href="#">Versichern</a>
+        </div>
+        <a href="#" class="login-btn">Log-in Banking</a>
+    </nav>
+
+    <!-- Content Wicket Child -->
+    <wicket:child/>
+
+    <!-- BIC Bar -->
+    <div class="bic-bar">
+        BIC: INGDDEFFXXX <button>Kopieren</button>
+    </div>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>ING</h3>
+                <a href="#">Unternehmen</a>
+                <a href="#">Karriere</a>
+                <a href="#">Presse</a>
+            </div>
+            <div class="footer-col">
+                <h3>Rechtliches</h3>
+                <a href="#">Datenschutz</a>
+                <a href="#">AGB</a>
+                <a href="#">Impressum</a>
+            </div>
+            <div class="footer-col">
+                <h3>Social Media</h3>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<wicket:extend>
+    <div class="container">
+        <h1>Girokonto beantragen</h1>
+
+        <form wicket:id="form">
+            <div class="card">
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 20%;"></div>
+                </div>
+
+                <div class="card-content-vertical">
+
+                    <div wicket:id="feedback"></div>
+
+                    <h2>Na dann los! Wie hei&szlig;en Sie?</h2>
+
+                    <!-- Salutation -->
+                    <div class="form-group">
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label class="form-label">Anrede</label>
+                                <div class="radio-options">
+                                    <label class="radio-label">
+                                        <input type="radio" name="salutationGroup" value="Frau" required /> Frau
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="salutationGroup" value="Herr" required /> Herr
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="salutationGroup" value="Neutral" required /> Neutrale
+                                        Anrede
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="form-group half-width">
+                                <label class="form-label">Titel (optional)</label>
+                                <div class="radio-options">
+                                    <label class="radio-label">
+                                        <input type="checkbox" wicket:id="titleDr" /> Dr.
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="checkbox" wicket:id="titleProf" /> Prof.
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Name Fields -->
+                    <div class="form-row">
+                        <div class="form-group half-width">
+                            <label class="form-label">Vorname</label>
+                            <input type="text" wicket:id="firstName" class="form-input" />
+                        </div>
+                        <div class="form-group half-width">
+                            <label class="form-label">Nachname</label>
+                            <input type="text" wicket:id="lastName" class="form-input" />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Geburtsname (optional)</label>
+                        <input type="text" wicket:id="birthName" class="form-input" />
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group half-width">
+                            <label class="form-label">Mobilnummer</label>
+                            <input type="text" wicket:id="mobileNumber" class="form-input" />
+                        </div>
+                    </div>
+
+                    <div class="action-area" style="display:flex; justify-content: space-between; align-items: center;">
+                        <a href="#" wicket:id="backButton" class="back-btn"
+                            style="color:#666; text-decoration:none; font-weight:bold; font-size:14px;">Zur&uuml;ck</a>
+                        <button class="next-btn" type="submit">Weiter</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</wicket:extend>
