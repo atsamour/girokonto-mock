@@ -1,11 +1,11 @@
-# ING Girokonto Recreation
+# BANK Girokonto Recreation
 
-This project is a recreation of the ING Girokonto page using **Apache Wicket 9**. It aims to faithfully reproduce the user interface and logic of the original ING application process.
+This project is a recreation of the BANK Girokonto page using **Apache Wicket 9**. It aims to faithfully reproduce the user interface and logic of the original BANK application process.
 
 ## Features
 
 - Built with Apache Wicket 9.
-- Responsive design following ING's aesthetic.
+- Responsive design following BANK's aesthetic.
 - Includes several steps of the application process:
     - `HomePage`: Starting point of the application.
     - `PersonalDataPage`: Form for entering personal information.
